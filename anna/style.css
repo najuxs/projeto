@@ -1,0 +1,42 @@
+
+.btn-primary, .btn-success {
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+  }
+
+  .btn-primary:focus, .btn-success:focus {
+    outline: 3px solid #80bdff;
+    outline-offset: 2px;
+  }
+
+  body {
+    background-color: #f4f6f8;
+    color: #333;
+    line-height: 1.6;
+  }
+
+  .navbar-nav .nav-item + .nav-item {
+    margin-left: 1rem;
+  }
+
+  .form-control {
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    padding: 0.5rem 0.75rem;
+    font-size: 1rem;
+  }
+ 
+  .form-control::placeholder {
+    color: #6c757d;
+    opacity: 1;
+  }
+
+  .btn-primary:hover {
+    background-color: #003f7f;
+    border-color: #003f7f;
+  }
+  
+  .btn-success:hover {
+    background-color: #1c7430;
+    border-color: #1c7430;
+  }
+  
